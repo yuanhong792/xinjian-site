@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5fa">
+  <meta name="description" content="信笺是面向公司内部的即时通讯工作台，覆盖同事沟通、跨部门协作、门店交接和工作资料分享。">
+  <title>信笺｜公司内部沟通工作台</title>
+  <link rel="canonical" href="https://yuanhong792.github.io/xinjian-site/">
+  <meta property="og:title" content="信笺｜公司内部沟通工作台">
+  <meta property="og:description" content="工作消息、项目进度和门店交接，都可以回到对应的会话里查看。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yuanhong792.github.io/xinjian-site/">
+  <link rel="icon" href="mark.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="#main"><img src="mark.png" width="42" height="42" alt="">信笺</a>
+      <nav aria-label="官网导航"><a href="#experience">产品演示</a><a href="#scenarios">工作场景</a><a href="#guide">员工指引</a></nav>
+      <a class="button button-small" href="#guide">内部试用</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="frame hero-inner">
+        <div class="hero-copy">
+          <p class="kicker"><span></span> 公司内部即时通讯</p>
+          <h1 id="hero-title">工作消息，<br><em>回到工作台。</em></h1>
+          <p class="lede">在信笺联系同事、同步项目进度，也把现场照片、工作表格和语音说明留在对应会话里。换班接手时，从原来的讨论接着做。</p>
+          <div class="hero-actions"><a class="button" href="#experience">体验工作会话</a><a class="button button-outline" href="#scenarios">查看工作场景</a></div>
+        </div>
+
+        <section id="experience" class="demo" aria-label="信笺互动工作会话">
+          <div class="workbench">
+            <header class="workbench-top">
+              <span class="workbench-brand"><img src="mark.png" width="26" height="26" alt="">信笺工作台</span>
+              <span class="demo-state">产品演示</span>
+            </header>
+            <div class="workbench-body">
+              <aside class="threads" aria-label="演示会话">
+                <p class="threads-label">工作会话</p>
+                <div class="thread-list">
+                  <button type="button" class="thread" data-room="handover" aria-pressed="true"><span class="avatar cyan" aria-hidden="true">交</span><span><b>门店交接群</b><small>晚班交接表已更新</small></span></button>
+                  <button type="button" class="thread" data-room="project" aria-pressed="false"><span class="avatar violet" aria-hidden="true">项</span><span><b>项目协作群</b><small>确认到货时间</small></span></button>
+                  <button type="button" class="thread" data-room="colleague" aria-pressed="false"><span class="avatar peach" aria-hidden="true">林</span><span><b>同事小林</b><small>收到巡检记录</small></span></button>
+                </div>
+              </aside>
+              <div class="conversation">
+                <div class="conversation-head">
+                  <span id="room-avatar" class="avatar cyan" aria-hidden="true">交</span>
+                  <div><b id="room-title">门店交接群</b><small id="room-type">群聊</small></div>
+                </div>
+                <div id="messages" class="messages" role="log" aria-label="演示消息" aria-relevant="additions" tabindex="0">
+                  <p class="message-date">今天</p>
+                  <div class="message"><span class="message-author">小林</span><div class="bubble">晚班交接表更新了。工位 2 还有一项待复检。</div></div>
+                  <div class="message outgoing"><div class="bubble">收到。接班后我先复检，结果发群里。</div></div>
+                  <div class="message"><span class="message-author">小林</span><div class="bubble file-bubble"><span class="file-icon" aria-hidden="true">表</span><span><b>晚班交接表.xlsx</b><small>演示文件</small></span></div></div>
+                </div>
+                <form id="composer" class="composer">
+                  <label class="sr-only" for="message">演示消息内容</label>
+                  <input id="message" name="message" maxlength="160" placeholder="试着发一条工作消息" autocomplete="off" required>
+                  <button class="send" type="submit">发送<span class="sr-only">演示消息</span></button>
+                </form>
+              </div>
+            </div>
+          </div>
+          <p class="demo-note">可切换会话并试发消息，演示内容仅在本页显示。</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="frame scenarios" id="scenarios" aria-labelledby="scenarios-title">
+      <header class="section-head">
+        <div><p class="kicker"><span></span> 工作场景</p><h2 id="scenarios-title">从找同事到交接现场</h2></div>
+        <p>在通讯录找人，在项目群同步进度，再把下一班需要的资料留到交接会话。</p>
+      </header>
+      <div class="scenario-layout">
+        <article class="photo-story">
+          <img src="handover.webp" alt="两位门店同事在工位一起核对交接清单的场景示意" width="1200" height="800" loading="lazy" decoding="async">
+          <div class="photo-caption"><h3>门店交接</h3><p>把待复检事项、现场图片和交接表留在群里，接班同事知道先处理什么。</p></div>
+        </article>
+        <div class="scenario-list">
+          <article class="scenario"><span class="scenario-icon icon-people" aria-hidden="true"><i></i><i></i></span><div><h3>在通讯录找到同事</h3><p>组织通讯录同步后，可以按部门浏览成员，或用姓名搜索已开通信笺的同事。</p></div></article>
+          <article class="scenario"><span class="scenario-icon icon-chat" aria-hidden="true"><i></i><i></i></span><div><h3>跨部门进度集中讨论</h3><p>给项目建群，把采购到货、仓库反馈和安装排期汇总到同一个会话里。</p></div></article>
+          <article class="scenario"><span class="scenario-icon icon-file" aria-hidden="true"><i></i></span><div><h3>把工作资料留在会话</h3><p>发文字、语音、图片或文件，置顶关键消息，方便后来接手的同事回查。</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide" class="guide" aria-labelledby="guide-title">
+      <div class="frame guide-inner">
+        <div class="guide-copy"><p class="kicker"><span></span> 员工指引</p><h2 id="guide-title">使用公司提供的入口</h2><p>信笺用于内部工作沟通。工作台地址、账号开通方式和安卓内测安装包由公司管理员提供。</p></div>
+        <div class="faq" aria-label="常见使用问题">
+          <details><summary>怎样加入公司工作台？</summary><p>从公司管理员获取工作台地址和登录方式。登录后，可以从通讯录找同事，或进入已经加入的工作群。</p></details>
+          <details><summary>怎样在安卓手机上试用？</summary><p>安装公司发放的签名内测包，打开右上角「服务器」，填入公司提供的地址后登录。</p></details>
+          <details><summary>员工可以用公司的飞书账号吗？</summary><p>公司管理员启用飞书授权后，可按已配置的方式登录。通讯录显示管理员已经授权并同步的部门和成员。</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="frame site-footer"><a class="brand" href="#main"><img src="mark.png" width="34" height="34" alt="">信笺</a><span>公司内部沟通工作台</span><a href="#main">回到顶部</a></footer>
+</body>
+</html>
