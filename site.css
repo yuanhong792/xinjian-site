@@ -177,5 +177,5 @@ h2 { margin: 0; font-size: clamp(2.1rem, 3.35vw, 3.35rem); letter-spacing: -.06e
 @media (max-width: 20rem) {
   .header-inner nav a:nth-child(2) { display: none; }
   .hero-actions .button { padding-inline: .78rem; }
-  .messages { height: 17rem; }
+  .messages { height: 17.75rem; }
 }
